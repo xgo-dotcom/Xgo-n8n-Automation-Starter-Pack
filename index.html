@@ -23,7 +23,14 @@ th{background:var(--navy);color:#fff} .tag{display:inline-block;background:#E6F2
 footer{text-align:center;color:var(--muted);font-size:15px;padding:20px}
 @media(max-width:640px){body{font-size:17px} main{padding:14px} header h1{font-size:22px}}
 </style></head><body>
-<header><h1>n8n Automation Starter Pack<span class="badge">v1.3.2</span></h1><p>Three workflows for a small business — import, connect, test.</p></header>
+<header><h1>n8n Automation Starter Pack<span class="badge">v1.3.2</span></h1><p>Three workflows for a small business — import, connect, test.</p><section id="xgo-subscribe" aria-label="Subscribe with Stripe or PayPal" style="max-width:960px;margin:14px auto;padding:14px 16px;border:1px solid rgba(255,201,71,.55);border-radius:16px;background:rgba(10,22,40,.88);color:#eef6ff;text-align:center;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;box-sizing:border-box">
+<div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
+<a href="https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00" target="_blank" rel="noopener noreferrer" data-xgo-payment-provider="stripe" title="Subscribe safely on Stripe — A$20/month" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#635bff;color:#fff;font-weight:800;cursor:pointer;opacity:1;text-decoration:none;text-align:center;display:flex;align-items:center;justify-content:center;box-sizing:border-box">💳 Subscribe with Stripe — A$20/month</a>
+<button type="button" disabled aria-disabled="true" data-xgo-payment-provider="paypal" title="PayPal subscription checkout is being set up" style="flex:1 1 220px;max-width:360px;padding:13px 16px;border:0;border-radius:12px;background:#ffc439;color:#111;font-weight:800;cursor:not-allowed;opacity:.75">🅿️ Subscribe with PayPal — A$20/month</button>
+</div>
+<p style="margin:10px 0 0;font-size:13px;line-height:1.45;color:#cfe3ff">Subscription only — software package + app included in the A$20/month subscription. Stripe checkout is live — tap Subscribe with Stripe to pay safely on Stripe. PayPal checkout is still being set up, so that button is not live yet and takes no payment. Pay only on Stripe checkout (or PayPal once live) — never by bank transfer, gift card or code — and cancel any time with Stripe or PayPal. No card details are entered in this app.</p>
+</section>
+</header>
 <nav><button data-screen="flows" class="active">Workflows</button><button data-screen="test" class="">Run a test</button><button data-screen="settings" class="">Settings</button><button data-screen="help" class="">Help & Privacy</button></nav><main>
 <section class="screen active" id="flows"><div class="card"><h2>Workflows</h2><p class="muted">Three workflows, ready to import into your own n8n. All inactive until you turn them on.</p><div id="wlist"></div></div></section>
 <section class="screen" id="test"><div class="card"><h2>Run a test</h2><p class="muted">Try a workflow with sample data, on this device. Nothing is sent anywhere.</p>

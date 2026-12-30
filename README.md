@@ -123,7 +123,7 @@ Each file has 4 nodes, is set to inactive (`"active": false`), and all of its co
 ## How Xgo compares with the big platforms — honestly
 
 - **Simple:** single-file or standard-library code a buyer can read, edit, and run on their own computer. No hidden service, no black box, no 100-file install.
-- **Offline demo, subscription only:** the demo runs with no account, no API key, and no internet connection. One-off price, no monthly fee, no per-message bill.
+- **Offline demo, subscription only:** the demo runs with no account, no API key, and no internet connection. Subscription only — no one-off purchase and no per-message bill from Xgo; cancel any time through Stripe (or PayPal once live).
 - **Yours to keep:** the files are the buyer's to run and change. No account to be locked out of, no platform change that takes a feature away overnight.
 - **Honest limits, in writing:** every pack says what it does not do.
 
@@ -167,3 +167,27 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 - Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
 - PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
 
+
+## Testing
+
+With Node.js installed, run `node test.js` from this package folder. All checks should pass before any change is merged. Changes are ask-first and pull-request only, and only moelzy merges.
+
+## Add to your phone Home Screen
+
+Open this package's `index.html` in your phone browser, then use **Add to Home Screen** (iPhone Safari: Share button; Android Chrome: browser menu) to keep an Xgo shortcut with the rest of your apps. This is a browser shortcut, not an App Store or Google Play install: it opens the same page, needs the file or hosted page to stay where it is, and does not change the honest demo/starter limits above. It never asks for your password, card details or one-time codes.
+
+
+## Files (23 top-level entries)
+
+`.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `01-lead-to-sheet-and-email.json` · `02-order-to-invoice-draft.json` · `03-enquiry-to-log-and-auto-reply.json` · `404.html` · `BRANCH-PROTECTION.md` · `CHANGELOG.md` · `CODE_OF_CONDUCT.md` · `CODEOWNERS` · `CONTRIBUTING.md` · `GEMINI.md` · `index.html` · `LICENSE` · `PRIVACY.md` · `README.md` · `SECURITY.md` · `SUPPORT.md` · `test.js` · `validate.py` · `workflows.html`
+
+The app/demo files are the starting point; the support, privacy, security, licence, changelog and GitHub permission files explain the honest demo/starter limits and how to get help. Ask first / pull request only / only moelzy merges; never send passwords, card details or one-time codes. Where a subscription is shown, pay only through the official Stripe checkout link in this README (PayPal only once the owner confirms it is live).
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Xgo n8n Automation Starter Pack uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `index.html`. Image: AI-generated realistic picture — not a photograph. Honest limits: A live connection, if you want one later, needs your own account/API key — see the Honest limits section below.

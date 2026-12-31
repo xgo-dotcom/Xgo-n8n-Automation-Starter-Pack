@@ -1,6 +1,6 @@
 # n8n Automation Starter Pack
 
-**Version: 1.3.2**  •  **Price: US$49 one-off**  •  Works offline, no account needed
+**Version: 1.3.2**  •  **Price: US$49 subscription**  •  Works offline, no account needed
 
 ## What's new in v1.3.0 (Dec 2026)
 
@@ -17,7 +17,7 @@
 - **Offline mode:** the built-in features run on your own device with no internet connection and no API key. A live connection, if you want one later, needs your own account/API key — see the Honest limits section below.
 
 
-**Price: US$49 one-off**
+**Price: US$49 subscription**
 **By Joel Garland — Xgo AI**
 
 ## What it is
@@ -112,7 +112,7 @@ Each file has 4 nodes, is set to inactive (`"active": false`), and all of its co
 - No guarantee of any kind. Test everything with sample data before you turn a workflow Active. Do not use a workflow with real customer data until you have checked what it does.
 - This pack is for your own business use. You may use the workflows in your own business, but do not resell the pack itself as your own work.
 
-**US$49 one-off.**
+**US$49 subscription.**
 
 ## Speed — quicker response time
 
@@ -123,7 +123,7 @@ Each file has 4 nodes, is set to inactive (`"active": false`), and all of its co
 ## How Xgo compares with the big platforms — honestly
 
 - **Simple:** single-file or standard-library code a buyer can read, edit, and run on their own computer. No hidden service, no black box, no 100-file install.
-- **Offline demo, no subscription:** the demo runs with no account, no API key, and no internet connection. One-off price, no monthly fee, no per-message bill.
+- **Offline demo, subscription only:** the demo runs with no account, no API key, and no internet connection. Subscription only — no one-off purchase and no per-message bill from Xgo; cancel any time through Stripe (or PayPal once live).
 - **Yours to keep:** the files are the buyer's to run and change. No account to be locked out of, no platform change that takes a feature away overnight.
 - **Honest limits, in writing:** every pack says what it does not do.
 
@@ -139,7 +139,7 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 
 **What this product does with it:** Optional upgrade: add an HTTP Request node to any of the 3 workflows that calls Gemini's `generateContent` endpoint — for example, to draft the customer reply in workflow 03 or summarise an enquiry before it is logged. Put your key in n8n's credentials, never in the workflow JSON. The workflows work as-is without Gemini.
 
-**Honest limits:** This product does not beat Gemini on raw capability, model size, or scale — Gemini is Google's model, and this starter simply gives you a simple way to use it. Gemini needs internet, your own key, and Google's usage terms (which may include charges). The product still works fully offline without Gemini. Gemini can get things wrong, so check its answers before acting on them. What Xgo offers instead is honest and simple: a one-off price, no subscription, no account needed, and a starter made to help people.
+**Honest limits:** This product does not beat Gemini on raw capability, model size, or scale — Gemini is Google's model, and this starter simply gives you a simple way to use it. Gemini needs internet, your own key, and Google's usage terms (which may include charges). The product still works fully offline without Gemini. Gemini can get things wrong, so check its answers before acting on them. What Xgo offers instead is honest and simple: a subscription price, subscription only, no account needed, and a starter made to help people.
 
 ## Future-proofing (v1.3.2 — Dec 2026)
 
@@ -158,3 +158,36 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 - How to use: open the main HTML file, use the left rail to jump to top / specifications / limits, follow the in-app steps.
 - Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
 - © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
+
+## Testing
+
+With Node.js installed, run `node test.js` from this package folder. All checks should pass before any change is merged. Changes are ask-first and pull-request only, and only moelzy merges.
+
+## Add to your phone Home Screen
+
+Open this package's `index.html` in your phone browser, then use **Add to Home Screen** (iPhone Safari: Share button; Android Chrome: browser menu) to keep an Xgo shortcut with the rest of your apps. This is a browser shortcut, not an App Store or Google Play install: it opens the same page, needs the file or hosted page to stay where it is, and does not change the honest demo/starter limits above. It never asks for your password, card details or one-time codes.
+
+
+## Files (23 top-level entries)
+
+`.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `01-lead-to-sheet-and-email.json` · `02-order-to-invoice-draft.json` · `03-enquiry-to-log-and-auto-reply.json` · `404.html` · `BRANCH-PROTECTION.md` · `CHANGELOG.md` · `CODE_OF_CONDUCT.md` · `CODEOWNERS` · `CONTRIBUTING.md` · `GEMINI.md` · `index.html` · `LICENSE` · `PRIVACY.md` · `README.md` · `SECURITY.md` · `SUPPORT.md` · `test.js` · `validate.py` · `workflows.html`
+
+The app/demo files are the starting point; the support, privacy, security, licence, changelog and GitHub permission files explain the honest demo/starter limits and how to get help. Ask first / pull request only / only moelzy merges; never send passwords, card details or one-time codes. Where a subscription is shown, pay only through the official Stripe checkout link in this README (PayPal only once the owner confirms it is live).
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Xgo n8n Automation Starter Pack uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `index.html`. Image: AI-generated realistic picture — not a photograph. Honest limits: A live connection, if you want one later, needs your own account/API key — see the Honest limits section below.
